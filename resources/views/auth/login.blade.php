@@ -128,7 +128,7 @@
             </div>
 
             <!-- Demo Credentials -->
-            <div class="mt-6 bg-blue-50 rounded-lg p-4">
+            <!-- <div class="mt-6 bg-blue-50 rounded-lg p-4">
                 <p class="text-sm font-medium text-blue-900 mb-2">Coba Demo:</p>
                 <div class="space-y-2 text-xs text-blue-800">
                     <p><span class="font-semibold">Admin:</span> admin@catering.com / password123</p>
@@ -136,7 +136,7 @@
                     <p><span class="font-semibold">Kurir:</span> kurir@catering.com / password123</p>
                     <p><span class="font-semibold">Owner:</span> owner@catering.com / password123</p>
                 </div>
-            </div>
+            </div> -->
         </div>
     </div>
 
